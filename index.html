@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculatrice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <section class="calculater d-grid justify-content-center gap-row-5">
+
+        <div class="container d-flex justify-content-center align-items-center flex-column gap-5 flex-wrap "
+            style="height: 100%; width: 100%;">
+            <div class="affich">
+                <input type="text" class="form-control" disabled id="display">
+                <div class="backspace col-3 ml-5"><button onclick="backspace()" class="btn btn-primary" style='width:250%'>⌫</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3"><button onclick="clearDisplay()" class="btn btn-primary"
+                        style='width:170%; height:290%'>AC</button></div>
+                <div class="col-3"><button onclick="toggleSign()" class="btn btn-primary"
+                        style='width:170%; height:290%'>+/-</button></div>
+                <div class="col-3"><button onclick="percent()" class="btn btn-primary" style='width:170%; height: 290%;'>%</button>
+                </div>
+                <div class="col-3"><button onclick="operate('/')" class="btn btn-primary" style='width:170%; height:290%'>/</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3"><button onclick="number(7)" class="btn btn-primary" style='width:170%; height:290%'>7</button>
+                </div>
+                <div class="col-3"><button onclick="number(8)" class="btn btn-primary" style='width:170%; height:290%'>8</button>
+                </div>
+                <div class="col-3"><button onclick="number(9)" class="btn btn-primary" style='width:170%; height:290%'>9</button>
+                </div>
+                <div class="col-3"><button onclick="operate('*')" class="btn btn-primary" style='width:170%; height:290%'>*</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3"><button onclick="number(4)" class="btn btn-primary" style='width:170%; height:290%'>4</button>
+                </div>
+                <div class="col-3"><button onclick="number(5)" class="btn btn-primary" style='width:170%; height:290%'>5</button>
+                </div>
+                <div class="col-3"><button onclick="number(6)" class="btn btn-primary" style='width:170%; height:290%'>6</button>
+                </div>
+                <div class="col-3"><button onclick="operate('-')" class="btn btn-primary" style='width:170%; height:290%'>-</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3"><button onclick="number(1)" class="btn btn-primary" style='width:170%; height:290%'>1</button>
+                </div>
+                <div class="col-3"><button onclick="number(2)" class="btn btn-primary" style='width:170%; height:290%'>2</button>
+                </div>
+                <div class="col-3"><button onclick="number(3)" class="btn btn-primary" style='width:170%; height:290%'>3</button>
+                </div>
+                <div class="col-3"><button onclick="operate('+')" class="btn btn-primary" style='width:170%; height:290%'>+</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3"><button onclick="number(0)" style='width:250%; height:150%' class="btn btn-primary">0</button>
+                </div>
+                <div class="col-3"><button onclick="decimal()" style='width:170%; height:150%' class="btn btn-primary">.</button>
+                </div>
+                <div class="col-3"><button onclick="result('=')" style='width:170%; height:150%' class="btn btn-success">=</button>
+                </div>
+
+            </div>
+            <script src="script.js"></script>
+    </section>
+</body>
+<style>
+.calculater{
+    height: 100vh;
+    width: 100vw;
+    background-color: #f0f0f0;
+    gap: 50px !important;
+}
+
+.backspace{
+    margin-left: 150px;
+    margin-top: 5px;
+}
+
+.container{
+    gap: 50px !important;
+}
+
+.col-3{
+    padding: 17px !important;
+}
+</style>
+
+</html>
